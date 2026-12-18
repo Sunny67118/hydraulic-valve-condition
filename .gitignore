@@ -224,3 +224,7 @@ __marimo__/
 
 # Données locales (non versionnées)
 data/
+
+# macOS
+.DS_Store
+
